@@ -1,0 +1,90 @@
+{
+  "name": "Happiness Data Dark Theme",
+  "dataColors": [
+    "#4FC3F7",
+    "#81C784",
+    "#FFD54F",
+    "#BA68C8",
+    "#E57373",
+    "#64B5F6",
+    "#AED581",
+    "#FFB74D",
+    "#9575CD",
+    "#90A4AE"
+  ],
+  "background": "#1E1E1E",
+  "foreground": "#F5F5F5",
+  "tableAccent": "#4FC3F7",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "titleText": [
+          {
+            "fontColor": { "solid": { "color": "#F5F5F5" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 14
+          }
+        ],
+        "labelText": [
+          {
+            "fontColor": { "solid": { "color": "#E0E0E0" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 12
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#252526" } }
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#1E1E1E" } }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#252526" } }
+          }
+        ],
+        "outlineColor": [
+          {
+            "solid": { "color": "#4FC3F7" }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "titleText": [
+          {
+            "fontColor": { "solid": { "color": "#F5F5F5" } }
+          }
+        ],
+        "labels": [
+          {
+            "color": { "solid": { "color": "#FFD54F" } }
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#2A2A2A" } }
+          }
+        ]
+      }
+    }
+  }
+}
